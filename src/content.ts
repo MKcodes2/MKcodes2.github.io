@@ -297,7 +297,7 @@ export const codingHub = {
 export const biologyHub = {
   facts: [
     'BSc Molecular Biology & Genetics, 240 ECTS',
-    'Final grade 9.22/10 ("Excellent", top band 8.5–10), ranked 3rd in my year',
+    'Final grade: 9.22/10 ("Excellent", top band 8.5–10, equiv. to UK\'s \"first\")',
     'Thesis grade: 10/10',
   ],
   intro: [
